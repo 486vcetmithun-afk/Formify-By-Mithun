@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #1e1e1e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 20px;
+            width: 700px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            position: relative; /* important for logo positioning */
+        }
+
+        /* 🔥 Logo style */
+        .logo {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%; /* makes circle */
+            object-fit: cover;
+            border: 3px solid #ccc;
+        }
+
+        h2 {
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+        }
+
+        .form-group {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        input, select {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #00aaff;
+        }
+
+        .full-width {
+            width: 100%;
+        }
+
+        .submit-btn {
+            margin-top: 20px;
+            text-align: right;
+        }
+
+        button {
+            background: #2aa7d6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1b8bb4;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- 🔥 Top Left Logo -->
+    <img src="c:\Users\mithu\Downloads\IMG_7860.JPG.jpeg" alt="Company Logo" class="logo">
+
+    <form>
+        <div class="form-row">
+            <div class="form-group">
+                <label>First Name *</label>
+                <input type="text" required>
+            </div>
+            <div class="form-group">
+                <label>Last Name *</label>
+                <input type="text" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Gender *</label>
+                <input type="text" required>
+            </div>
+            <div class="form-group">
+                <label>Age *</label>
+                <input type="number" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>User Email *</label>
+                <input type="email" required>
+            </div>
+            <div class="form-group">
+                <label>User Password *</label>
+                <input type="password" required>
+            </div>
+        </div>
+
+        <h2>Billing Address</h2>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Address *</label>
+                <input type="text" required>
+            </div>
+            <div class="form-group">
+                <label>Company *</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group full-width">
+                <label>Country *</label>
+                <select required>
+                    <option>India</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                    <option>Afghanistan</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group full-width">
+                <label>Phone *</label>
+                <input type="tel" required>
+            </div>
+        </div>
+
+        <div class="submit-btn">
+            <button type="submit">Submit</button>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
